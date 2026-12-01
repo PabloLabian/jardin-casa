@@ -232,7 +232,10 @@ guias: [
 avisos: [
   { desde: "2026-10-12", hasta: "2026-10-24", icono: "⏱️", texto: "Depuradora en AUTO, 5 h al día (de 11 a 16 en el reloj). Si el cloro baja de 1, sube a 8 h unos días. Nivel a la mitad del skimmer." },
   { desde: "2026-10-25", hasta: "2026-11-08", icono: "⏱️", texto: "Hasta invernar (fin de semana del 7-8 de noviembre): depuradora en AUTO, 5 h al día. Si ya la invernaste, 2-3 h y marca la tarea." },
-  { desde: "2026-11-09", hasta: "2027-03-31", icono: "⏱️", texto: "Depuradora en AUTO, 2-3 h al día (piscina invernada): deja solo los dientes de 12 a 14 o 15." }
+  { desde: "2026-11-09", hasta: "2026-11-30", icono: "⏱️", texto: "Depuradora en AUTO, 2-3 h al día (piscina invernada): deja solo los dientes de 12 a 14 o 15." },
+  { desde: "2026-12-01", hasta: "2026-12-13", icono: "✅", texto: "En noviembre no se marcó ninguna tarea ni compra. Lo que hayas hecho o comprado, márcalo: así el calendario de diciembre se ordena solo. Lo que no, está movido a diciembre." },
+  { desde: "2026-12-01", hasta: "2026-12-13", icono: "⏱️", texto: "Depuradora en AUTO: 2-3 h al día si ya está invernada (dientes de 12 a 14 o 15). Si aún no, 4 h al día hasta invernarla el fin de semana del 12-13." },
+  { desde: "2026-12-14", hasta: "2027-03-31", icono: "⏱️", texto: "Depuradora en AUTO, 2-3 h al día (piscina invernada): deja solo los dientes de 12 a 14 o 15." }
 ],
 
 /* Tipos de repetición:
@@ -299,15 +302,15 @@ tareas: [
   sinoSe: "Calvas todo el invierno, con hueco para malas hierbas. Habría que esperar a marzo.",
   importante: "Si no da tiempo antes del 25 de octubre, no sembrar en noviembre: se pasa a marzo-abril. No echar abono encima de la semilla recién sembrada. El riego automático no vale para esto: va todo junto y regar todo el jardín a diario encharcaría árboles y huerto. Mirar la fecha de las cajas de semilla: si tienen varios años, echar algo más (45 g/m²)."
 },
-{ id: "c-abono-otono", area: "cesped", tipo: "hacer", titulo: "Abono de otoño del césped", prioridad: "importante", fecha: "2026-11-07", duracion: "20 min",
-  que: "Fortalecer la raíz y preparar el césped para el frío. El saco ya está comprado. Si lo echaste en octubre, marca la tarea como hecha. Si no, este sábado: es la última semana buena (el otoño viene templado y el césped aún crece).",
+{ id: "c-abono-otono", area: "cesped", tipo: "hacer", titulo: "Abono de otoño del césped", prioridad: "importante", fecha: "2027-10-09", duracion: "20 min",
+  que: "Fortalecer la raíz y preparar el césped para el frío. Si no lo echaste en noviembre de 2026, ya no toca (pasado el 15 de noviembre el césped no lo aprovecha): guarda el saco cerrado y en seco, que sirve para este.",
   material: ["abono-otono"],
   grupos: [["Medir y repartir el abono", [0,1,2,3]], ["Regar", [4]], ["Perros y limpieza", [5]]],
   pasos: [
-    "Con el césped seco (si acabas de regar las calvas, no importa: solo el resto tiene que estar seco).",
+    "Con el césped seco (las calvas recién regadas no importan: solo el resto tiene que estar seco).",
     "Cantidad: la de la etiqueta; si pone 30 g/m², para tus 132 m² son unos 4 kg. Pésalo o mídelo con un vaso: un vaso de agua lleno de abono son unos 200 g.",
     "Repartirlo a voleo por zonas (L trasera ≈ 2 kg, franja lateral ≈ 1,3 kg, entrada ≈ 0,7 kg), en dos pasadas cruzadas con la mitad cada una.",
-    "Las calvas sembradas el 10 de octubre ya han nacido: si la hierba nueva pasa de 5 cm, se puede abonar encima con media dosis. Si aún está muy rala, rodearlas. Rodear también los alcorques de los árboles.",
+    "Si has resembrado calvas en septiembre y la hierba nueva pasa de 5 cm, se puede abonar encima con media dosis. Si aún está muy rala, rodearlas. Rodear también los alcorques de los árboles.",
     "Regar justo después todo el césped (5-10 minutos con el automático, en manual, o con la manguera) para que el grano se deshaga y no se queme la hierba.",
     "Perros dentro hasta que esté regado y seco. Barrer los granos que caigan en la playa de la piscina o el patio: manchan la piedra."
   ],
@@ -315,10 +318,10 @@ tareas: [
   sinoSe: "Poca cosa: césped algo menos fuerte en primavera. Es recomendable, no obligatorio.",
   importante: "Después del 15 de noviembre ya no: con el suelo frío el césped no lo aprovecha y la lluvia lo lava. Si se pasa la fecha, el saco se guarda seco para el año que viene."
 },
-{ id: "c-ultima-siega", area: "cesped", tipo: "hacer", titulo: "Última siega del otoño", prioridad: "mantenimiento", fecha: "2026-11-28", duracion: "30 min",
-  que: "Dejar el césped a la altura buena para el invierno.",
+{ id: "c-ultima-siega", area: "cesped", tipo: "hacer", titulo: "Última siega del otoño", prioridad: "importante", fecha: "2026-12-06", duracion: "30 min",
+  que: "Dejar el césped a la altura buena para el invierno. Noviembre ha sido templado y con unos 100 mm de lluvia: el césped ha seguido creciendo, así que casi seguro hace falta. Con la hierba seca (a mediodía) y justo antes de vaciar el cortacésped.",
   pasos: [
-    "Segar a 5-6 cm (algo más alto que en octubre).",
+    "Segar a 5-6 cm (algo más alto que en octubre). Si está muy alta (más de 9 cm), dos pasadas: una a 7 cm y otra a 5-6 cm unos días después, para no cortar más de un tercio de golpe.",
     "Recoger bien la hierba cortada y las hojas.",
     "Después de esta, solo se siega en invierno si pasa de 7-8 cm."
   ],
@@ -364,8 +367,8 @@ tareas: [
 },
 
 /* ---------- FRUTALES ---------- */
-{ id: "f-podador", area: "frutales", tipo: "hacer", titulo: "Contratar podador para los frutales", prioridad: "importante", fecha: "2026-11-14", duracion: "Unas llamadas",
-  que: "Tener a alguien reservado para podar entre mediados de diciembre y febrero.",
+{ id: "f-podador", area: "frutales", tipo: "hacer", titulo: "Contratar podador para los frutales", prioridad: "urgente", fecha: "2026-12-03", duracion: "Unas llamadas",
+  que: "Tener a alguien reservado para podar entre mediados de diciembre y febrero. Estaba para noviembre: si ya lo tienes, márcala y dime qué día viene. Si no, esta semana, que en enero los buenos ya están llenos.",
   pasos: [
     "Preguntar a vecinos o en el vivero o la cooperativa de Torrijos o Novés.",
     "Árboles: higuera, peral, manzano, ciruelo, dos albaricoqueros y un melocotonero.",
@@ -375,12 +378,12 @@ tareas: [
   porque: "La poda de frutales es la tarea donde un error se paga con años de mala cosecha. Y los buenos podadores se llenan pronto.",
   sinoSe: "Árboles sin podar (menos fruta y más enfermedades) o podados mal."
 },
-{ id: "f-trat1", area: "frutales", tipo: "hacer", titulo: "Tratamiento de invierno 1/2: caída de la hoja", prioridad: "urgente", fecha: "2026-11-21", duracion: "1 h",
-  que: "Pulverizar los frutales cuando ya han perdido casi toda la hoja.",
+{ id: "f-trat1", area: "frutales", tipo: "hacer", titulo: "Tratamiento de invierno 1/2: caída de la hoja", prioridad: "urgente", fecha: "2026-12-05", duracion: "1 h",
+  que: "Pulverizar los frutales cuando ya han perdido casi toda la hoja. Estaba para el 21 de noviembre: si ya lo hiciste, márcalo. Si no, este sábado: la previsión es buena (seco, sin viento y mínimas de 2 °C) y con el otoño templado la hoja ha caído tarde, así que aún llega a tiempo.",
   material: ["pack-sipcam", "pulverizador", "epi"],
   grupos: [["Preparar: día, árboles y producto", [0,1,2,4]], ["Tratar con protección", [3,5]], ["Lavar el pulverizador", [6]]],
   pasos: [
-    "Esperar a que hayan caído la mayoría de las hojas (si aún tienen muchas, 1-2 semanas más).",
+    "Antes, recoger las momias y la fruta del suelo (tarea de cosecha del mismo día). A principios de diciembre ya deberían tener casi toda la hoja caída; si alguno aún tiene mucha, ese se trata el sábado siguiente.",
     "Árboles: el melocotonero (prioridad), los dos albaricoqueros, ciruelo, peral y manzano. Higuera y limonero no.",
     "Seguir las dosis y el orden de la guía del Pack Tratamiento Invierno de Sipcam. Si indica que fungicida y aceite van por separado, son dos pasadas.",
     "Mojar bien tronco y todas las ramas.",
@@ -392,7 +395,7 @@ tareas: [
   sinoSe: "Melocotoneros con lepra en primavera: hojas deformadas y rojizas y la cosecha perdida.",
   importante: "Nada de azufre 3-4 semanas antes o después: azufre y aceite juntos queman el árbol."
 },
-{ id: "f-estiercol", area: "frutales", tipo: "hacer", titulo: "Estiércol o compost a los frutales", prioridad: "mantenimiento", fecha: "2026-12-12", duracion: "45 min",
+{ id: "f-estiercol", area: "frutales", tipo: "hacer", titulo: "Estiércol o compost a los frutales", prioridad: "mantenimiento", fecha: "2026-12-19", duracion: "45 min",
   que: "El único abono del invierno, orgánico y de acción lenta.",
   material: ["estiercol"],
   pasos: [
@@ -516,9 +519,9 @@ tareas: [
 },
 
 /* ---------- COSECHAS ---------- */
-{ id: "f-cosecha-otono", area: "frutales", tipo: "cosecha", titulo: "Recoger la fruta del suelo y las momias", prioridad: "importante", fecha: "2026-11-14", duracion: "30 min",
-  ventana: "Octubre y noviembre",
-  que: "Pasada de octubre a noviembre: limpiar lo caído y quitar la fruta seca que quede colgada antes del tratamiento del 21 de noviembre.",
+{ id: "f-cosecha-otono", area: "frutales", tipo: "cosecha", titulo: "Recoger la fruta del suelo y las momias", prioridad: "importante", fecha: "2026-12-05", duracion: "30 min",
+  ventana: "Octubre a diciembre",
+  que: "Limpiar lo caído y quitar la fruta seca que quede colgada justo antes del tratamiento de invierno (el mismo sábado por la mañana). Sin hojas, las momias se ven muy bien.",
   material: ["guantes", "bolsas"],
   pasos: [
     "Manzanas: si al levantarla y girarla un poco se suelta sola, está lista. Si hay que tirar, aún no.",
@@ -632,8 +635,8 @@ tareas: [
 },
 
 /* ---------- HUERTO ---------- */
-{ id: "h-limpiar", area: "huerto", tipo: "hacer", titulo: "Arrancar las matas de verano antes de las heladas", prioridad: "importante", fecha: "2026-11-14", duracion: "1 h",
-  que: "Tomateras y pimientos se quitan antes de que la primera helada los mate. Las acelgas se quedan.",
+{ id: "h-limpiar", area: "huerto", tipo: "hacer", titulo: "Arrancar las matas de verano", prioridad: "importante", fecha: "2026-12-19", duracion: "1 h",
+  que: "Tomateras y pimientos fuera; las acelgas se quedan. Estaba para noviembre: si ya lo hiciste, márcala. En noviembre no ha helado en Novés, pero la primera helada llegará este mes y las mata.",
   material: ["guantes", "bolsas"],
   grupos: [["Arrancar y limpiar", [0,1,2]], ["Dejar la tierra descansando", [3]]],
   pasos: [
@@ -642,7 +645,7 @@ tareas: [
     "Las acelgas se quedan: aguantan el frío y dan hojas todo el invierno. Se cortan las de fuera a ras de la base y se deja el centro.",
     "Quitar malas hierbas y dejar la tierra descansando hasta primavera."
   ],
-  porque: "La primera helada (en Novés, normalmente a mediados o finales de noviembre) los mata. Dejarlos pudrirse deja hongos y plagas pasando el invierno en la tierra.",
+  porque: "La primera helada (en Novés, normalmente entre finales de noviembre y diciembre) los mata. Dejarlos pudrirse deja hongos y plagas pasando el invierno en la tierra.",
   sinoSe: "Los hongos pasan al año siguiente.",
   importante: "Perros: las hojas y los tomates verdes son tóxicos para ellos. Que no queden restos por el suelo."
 },
@@ -691,19 +694,19 @@ tareas: [
   sinoSe: "No se puede invernar: con algas debajo de la lona, en marzo hay una charca.",
   importante: "No mezclar nunca productos entre sí ni en el mismo cubo, y dejar 4-6 h entre pH y cloro. Guantes y gafas. El reductor apenas suelta vapor: basta con no inclinarse sobre el cubo. Dicloro, no hipoclorito cálcico: con agua tan dura mete más cal."
 },
-{ id: "p-grieta", area: "piscina", tipo: "revisar", titulo: "Revisar las grietas de la playa", prioridad: "importante", fecha: "2026-11-07", duracion: "10 min",
-  que: "Ver si las fisuras del pavimento llegan al borde del vaso.",
+{ id: "p-grieta", area: "piscina", tipo: "revisar", titulo: "Revisar las grietas de la playa", prioridad: "importante", fecha: "2026-12-05", duracion: "10 min",
+  que: "Ver si las fisuras del pavimento llegan al borde del vaso. Estaba para noviembre: si ya mandaste la foto, márcala. Diez minutos y antes de las primeras heladas fuertes.",
   pasos: [
     "Pasar el dedo: si hay hueco o escalón, es grieta.",
     "Mirar si llega a la coronación (las piezas del borde de la piscina).",
     "Golpear con los nudillos a ambos lados: sonido hueco = pieza despegada.",
     "Foto de cerca con referencia (un pie, un mechero) y otra general. A Claude."
   ],
-  porque: "Por una grieta junto al borde entra agua; al helar, se expande y la abre más. Hay que mirarlo antes de las primeras heladas (finales de noviembre).",
+  porque: "Por una grieta junto al borde entra agua; al helar, se expande y la abre más. Hay que mirarlo antes de las heladas fuertes (diciembre y enero).",
   sinoSe: "Reparación más cara en primavera."
 },
-{ id: "p-lona", area: "piscina", tipo: "hacer", titulo: "Limpiar la lona antes de ponerla", prioridad: "importante", fecha: "2026-11-07", duracion: "1 h (entre dos)",
-  que: "Lavarla el sábado para que se seque y ponerla el domingo, al acabar el invernaje. Si ya la lavaste en octubre, márcala como hecha.",
+{ id: "p-lona", area: "piscina", tipo: "hacer", titulo: "Limpiar la lona antes de ponerla", prioridad: "importante", fecha: "2026-12-12", duracion: "1 h (entre dos)",
+  que: "Lavarla el sábado para que se seque y ponerla el domingo, al acabar el invernaje. Si ya está puesta, márcala como hecha.",
   material: ["manguera-jardin"],
   grupos: [["Quitar la lona", [0,1]], ["Lavarla", [2,3]], ["Aclarar y secar", [4]], ["Guardarla", [5]]],
   pasos: [
@@ -718,7 +721,7 @@ tareas: [
   sinoSe: "Lona que huele, se mancha y dura menos años.",
   importante: "Nada de lejía, disolventes ni estropajo. Hidrolimpiadora solo a baja presión y a medio metro. Perros fuera mientras esté mojada con jabón."
 },
-{ id: "p-purga", area: "piscina", tipo: "hacer", titulo: "Desatascar la purga del filtro", prioridad: "opcional", fecha: "2026-11-14", duracion: "20 min",
+{ id: "p-purga", area: "piscina", tipo: "hacer", titulo: "Desatascar la purga del filtro", prioridad: "opcional", fecha: "2027-01-09", duracion: "20 min",
   que: "La rueda pequeña junto al manómetro, que sirve para sacar el aire del filtro, está atascada de cal.",
   pasos: [
     "Bomba en PARO.",
@@ -730,8 +733,8 @@ tareas: [
   porque: "Si entra aire en el filtro, filtra peor y la presión baila. La purga es la forma de sacarlo.",
   sinoSe: "Nada grave a corto plazo."
 },
-{ id: "p-aclarar", area: "piscina", tipo: "revisar", titulo: "Aspirar el fondo antes de invernar", prioridad: "importante", fecha: "2026-11-07", duracion: "1-1,5 h",
-  que: "Lo que quedó pendiente de octubre: aspirar el fondo y dejarlo todo como estaba. Es el primer paso del invernaje, el sábado por la mañana.",
+{ id: "p-aclarar", area: "piscina", tipo: "revisar", titulo: "Aspirar el fondo antes de invernar", prioridad: "importante", fecha: "2026-12-12", duracion: "1-1,5 h",
+  que: "Aspirar el fondo y dejarlo todo como estaba. Es el primer paso del invernaje, el sábado por la mañana. Si ya invernaste en noviembre, márcala.",
   grupos: [["Filtro", [0,1]], ["Aspirar el fondo", [2,3,4,5,6]], ["Dejarlo todo como estaba", [7,8]]],
   material: ["floculante", "kit-agua", "manguera"],
   pasos: [
@@ -774,8 +777,8 @@ tareas: [
   porque: "Dos mediciones por semana bastan con el agua fría de octubre.",
   sinoSe: "Agua turbia o verde."
 },
-{ id: "p-invernaje", area: "piscina", tipo: "hacer", titulo: "Invernar la piscina", prioridad: "urgente", fecha: "2026-11-07", duracion: "1-2 h",
-  que: "Dejar el agua protegida para todo el invierno. Estaba para el 24 de octubre y no está marcada: si ya la invernaste, márcala; si no, este fin de semana (sábado 7 y domingo 8). Solo con el agua ya transparente.",
+{ id: "p-invernaje", area: "piscina", tipo: "hacer", titulo: "Invernar la piscina", prioridad: "urgente", fecha: "2026-12-12", duracion: "1-2 h",
+  que: "Dejar el agua protegida para todo el invierno. Sigue sin marcar: si ya la invernaste, márcala. Si no, el fin de semana del 12 y 13 de diciembre. Con el agua ya fría (unos 10 °C) las algas van muy lentas, así que una semana más no cambia nada, pero que no pase de diciembre. Solo con el agua transparente.",
   material: ["kit-agua", "invernador", "cloro-choque", "minorador-ph"],
   grupos: [["Limpiar", [0]], ["Día 1: pH y cloro", [1,2]], ["Día 2: invernador", [3,4]], ["Depuradora y lona", [5,6]]],
   pasos: [
@@ -806,8 +809,8 @@ tareas: [
 },
 
 /* ---------- RIEGO ---------- */
-{ id: "r-apagar", area: "riego", tipo: "hacer", titulo: "Apagar el riego para el invierno", prioridad: "urgente", fecha: "2026-11-07", duracion: "20 min",
-  que: "Poner el programador en reposo y proteger lo que pueda helar.",
+{ id: "r-apagar", area: "riego", tipo: "hacer", titulo: "Apagar el riego para el invierno", prioridad: "urgente", fecha: "2026-12-05", duracion: "20 min",
+  que: "Poner el programador en reposo y proteger lo que pueda helar. Estaba para noviembre: si ya está apagado, márcala. Si no, este sábado: con los 100 mm que han caído en noviembre no hace ninguna falta regar y ya vienen mínimas de 0 °C.",
   pasos: [
     "Antes de apagarlo, foto del programador (pantalla y números de zonas) al buzón: así en marzo se programa bien la primavera.",
     "Programador en OFF (o modo \"lluvia\"). No quitar la pila: no pierde la programación.",
@@ -837,8 +840,8 @@ tareas: [
 },
 
 /* ---------- EXTERIOR / MÁQUINAS ---------- */
-{ id: "g-cortacesped", area: "cesped", tipo: "hacer", titulo: "Vaciar y guardar el cortacésped", prioridad: "mantenimiento", fecha: "2026-12-05", duracion: "20 min",
-  que: "Prepararlo para el invierno.",
+{ id: "g-cortacesped", area: "cesped", tipo: "hacer", titulo: "Vaciar y guardar el cortacésped", prioridad: "mantenimiento", fecha: "2026-12-06", duracion: "20 min",
+  que: "Prepararlo para el invierno, justo después de la última siega.",
   material: ["gasolina"],
   pasos: [
     "Dejar el motor en marcha hasta que se pare solo: depósito y carburador vacíos.",
@@ -925,15 +928,15 @@ material: [
         queEs: "Rastrillo en abanico de púas flexibles para recoger hojas del césped sin dañarlo.",
     cantidad: "1 (solo si no hay en el garaje).", precio: "8-18 €",
     links: [ { t: "Ejemplo: Escoba para hojas Geolia de acero (Leroy Merlin)", u: "https://www.leroymerlin.es/productos/escoba-con-mango-para-recoger-hojas-geolia-de-acero-de-44-5-cm-14052752.html" } ] },
-  { id: "estiercol", cat: "frutales", nombre: "Estiércol o compost en saco", aviso: "2026-11-02", tenerAntes: "2026-12-12",
+  { id: "estiercol", cat: "frutales", nombre: "Estiércol o compost en saco", aviso: "2026-12-01", tenerAntes: "2026-12-19",
     queEs: "Abono orgánico de acción lenta para los frutales en diciembre.",
     cantidad: "5-6 sacos de 50 L (medio saco o uno por árbol). Aguanta meses en el saco cerrado. Si los perros escarban, mejor compost.", precio: "5-8 €/saco",
     links: [ { t: "Ejemplo: Estiércol de caballo 50 L (Leroy Merlin)", u: "https://www.leroymerlin.es/productos/estiercol-de-caballo-hnos-aguado-50l-14662550.html" } ] },
-  { id: "manta", cat: "limonero", nombre: "Manta térmica antiheladas (velo de hibernación)", aviso: "2026-11-02", tenerAntes: "2026-11-28",
+  { id: "manta", cat: "limonero", nombre: "Manta térmica antiheladas (velo de hibernación)", aviso: "2026-12-01", tenerAntes: "2026-12-06",
     queEs: "Tela blanca muy ligera que deja pasar luz y aire pero guarda el calor. Se pone sobre la planta las noches de helada.",
     cantidad: "Un rollo de 2 x 10 m sobra para el limonero. Pinzas o cuerda para sujetarla.", precio: "10-15 €",
     links: [ { t: "Ejemplo: Velo de hibernación Geolia 2 x 10 m (Leroy Merlin)", u: "https://www.leroymerlin.es/productos/velo-de-hibernacion-de-polipropileno-2x10-m-82280829.html" } ] },
-  { id: "pulverizador", cat: "frutales", nombre: "Pulverizador de presión de 5-8 L", aviso: "2026-11-02", tenerAntes: "2026-11-14",
+  { id: "pulverizador", cat: "frutales", nombre: "Pulverizador de presión de 5-8 L", aviso: "2026-12-01", tenerAntes: "2026-12-04",
     gamas: [
       { nivel: "Básica", nombre: "Pulverizador de presión manual de 5 L", precio: "20-35 €", texto: "Se bombea a mano. Para dos o tres tratamientos al año sobra.", u: "https://www.nexmart.com/media/catalog/matabi/82842_flyer_matabi_es.pdf", recomendada: true },
       { nivel: "Si quieres más", nombre: "Pulverizador de mochila con batería (5 L)", precio: "60-120 €", texto: "No hay que bombear y la presión es constante. Merece la pena si tratas a menudo o tienes muchos árboles; para tu jardín es un capricho.", u: "https://www.cofan.es/images/content/FichasTecnicas/ftpFichaTecnica15921.pdf" }
@@ -943,7 +946,7 @@ material: [
     links: [ { t: "Ficha de ejemplo: Matabi Polita 7 (5 L útiles)", u: "https://www.nexmart.com/media/catalog/matabi/82842_flyer_matabi_es.pdf" },
              { t: "Ver pulverizadores en Leroy Merlin", u: "https://www.leroymerlin.es/search?q=pulverizador%20presion%20previa" } ],
     nota: "Uno de 5 L con lanza larga basta para tus árboles. Las mochilas de 12-16 L son para fincas." },
-  { id: "epi", cat: "herramientas", nombre: "Guantes de nitrilo, gafas y mascarilla FFP2", aviso: "2026-11-02", tenerAntes: "2026-11-14",
+  { id: "epi", cat: "herramientas", nombre: "Guantes de nitrilo, gafas y mascarilla FFP2", aviso: "2026-12-01", tenerAntes: "2026-12-04",
     queEs: "Protección para los tratamientos.", cantidad: "1 juego.", precio: "10 €",
     links: [], nota: "Cualquier ferretería o farmacia." },
   { id: "abono-primavera", cat: "cesped", nombre: "Abono de césped de primavera (liberación lenta)", uso: "Se usa en marzo y mayo; guardado seco aguanta sin problema.", aviso: "2026-11-02", tenerAntes: "2027-03-20",
@@ -959,7 +962,7 @@ material: [
     cantidad: "12-15 m, con sus terminales (los extremos que encajan en el limpiafondos y en la toma).", precio: "25-45 €",
     links: [ { t: "Ejemplo: manguera autoflotante 38 mm (ManoMano, elige el largo)", u: "https://www.manomano.es/p/manguera-autoflotante-eva-38mm-rollo-30m-con-terminales-corrugada-flexible-de-alta-resistencia-filtro-piscina-215776699" } ],
     nota: "Encontrada en casa. Va a la toma redonda pequeña de la pared, bajo el skimmer: no hace falta placa de skimmer." },
-  { id: "tijeras", cat: "herramientas", nombre: "Tijeras de podar de una mano (tipo bypass)", aviso: "2026-11-02", tenerAntes: "2026-11-14",
+  { id: "tijeras", cat: "herramientas", nombre: "Tijeras de podar de una mano (tipo bypass)", aviso: "2026-12-01", tenerAntes: "2027-01-09",
     gamas: [
       { nivel: "Básica", nombre: "Tijera bypass de gama media", precio: "15-30 €", texto: "Corta bien el primer año. Se mella antes y no tiene recambios.", u: "https://www.leroymerlin.es/productos/tijera-de-poda-a-una-mano-altuna-bypass-82063623.html" },
       { nivel: "Lo que haría yo", nombre: "Felco 2", precio: "50-65 €", texto: "La tijera de referencia de los profesionales. Dura décadas, se afila y todas sus piezas tienen recambio. Con nueve frutales y aromáticas, es de las pocas compras donde gastar más sale más barato.", u: "https://eu.felco.com/en-lu/products/felco-2", recomendada: true }
